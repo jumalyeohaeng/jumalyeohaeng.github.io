@@ -3,5 +3,16 @@
   "bio": "이번 주말 어디 가지? 영상 속 여행지 숙소 할인가 모음",
   "youtube": "https://www.youtube.com/@주말여행가자",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "stays": []
+  "stays": [
+    {
+      "no": 1,
+      "name": "평창 뇌운계곡글램핑",
+      "region": "강원 평창 뇌운계곡",
+      "hook": "투명 돔에서 별멍 · 계곡 옆 설경 · 1박 20만원 (12/16 기준)",
+      "photo": "noeun01.jpg",
+      "link": "https://link.coupang.com/a/jbInApggvs",
+      "added": "2026-12-04",
+      "keywords": "평창 글램핑 돔 별 별멍 불멍 은하수 계곡 설경 겨울 커플 애견동반 강원"
+    }
+  ]
 }
