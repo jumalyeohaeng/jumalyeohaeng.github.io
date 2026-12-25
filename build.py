@@ -52,7 +52,10 @@ header p{{margin:0;color:#4a5a66;font-size:15px}}
 .go{{font-size:13px;font-weight:700;color:#fff;background:#0aa3ef;border-radius:99px;padding:7px 11px;flex:none}}
 .new{{outline:3px solid #ffd400}}
 .new .region::after{{content:" · NEW";color:#e0a800}}
-.yt{{display:block;text-align:center;margin:0 0 18px;padding:14px;border-radius:14px;background:#ff2d2d;color:#fff;font-weight:800;text-decoration:none}}
+.yt{{display:block;text-align:center;margin:0 0 10px;padding:14px;border-radius:14px;background:#ff2d2d;color:#fff;font-weight:800;text-decoration:none}}
+.sns{{display:flex;gap:10px;margin:0 0 18px}}
+.sns a{{flex:1;text-align:center;padding:12px;border-radius:14px;background:#c13584;color:#fff;font-weight:800;text-decoration:none}}
+.sns a+a{{background:#14212b}}
 .card{{position:relative}}
 .no{{position:absolute;left:4px;top:4px;z-index:1;min-width:30px;height:30px;padding:0 8px;border-radius:99px;background:#14212b;
   color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px #0004}}
@@ -72,6 +75,7 @@ footer{{margin-top:22px;font-size:11.5px;color:#7a8790;text-align:center;line-he
 <p class="ad"><span>광고</span>{e(d['disclosure'])}</p>
 <header><img src="photos/profile.png" alt=""><h1>{e(d['title'])}</h1><p>{e(d['bio'])}</p></header>
 <a class="yt" href="{e(d['youtube'])}">▶ {e(d["title"])} 유튜브 구독하기</a>
+<div class="sns"><a href="{e(d['instagram'])}">인스타그램</a><a href="{e(d['threads'])}">스레드</a></div>
 <p class="hint">영상에서 본 <b>번호</b>나 이름을 검색하세요</p>
 <form class="search" onsubmit="go();return false">
   <input id="q" type="search" inputmode="search" placeholder="번호 · 숙소명 · 지역 · 키워드 (예: 1, 강릉, 오션뷰)" aria-label="번호 또는 이름 검색" oninput="filter()">
